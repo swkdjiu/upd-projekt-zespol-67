@@ -1,6 +1,5 @@
 # DriveNow - Zespół 67
 
-![CI](https://github.com/swkdjiu/upd-projekt-zespol-67/actions/workflows/ci.yml/badge.svg)
 
 ## Opis aplikacji
 DriveNow to aplikacja webowa do krótkoterminowego wynajmu samochodów, stworzona dla kierowców poszukujących szybkiego dostępu do aut w mieście oraz administratorów floty. Rozwiązuje problem papierowych protokołów odbioru i zwrotu pojazdu, przenosząc cały proces rezerwacji i weryfikacji stanu auta do przeglądarki. Użytkownicy mogą przeglądać dostępne samochody, rezerwować je na wybrane godziny oraz przesyłać zdjęcia pojazdu przed i po zakończeniu jazdy.
